@@ -1,1 +1,1 @@
-Welcome to the SimUDuck wiki
+Welcome to the SimUDuck wiki!
